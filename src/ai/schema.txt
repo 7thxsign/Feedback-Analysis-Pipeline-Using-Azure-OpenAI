@@ -1,0 +1,21 @@
+{
+  "themes": [
+    {
+      "name": "string",
+      "sentiment": "positive | neutral | negative",
+      "evidence": ["string"]
+    }
+  ],
+  "complaints": [
+    {
+      "issue": "string",
+      "severity": "low | medium | high"
+    }
+  ],
+  "recommendations": [
+    {
+      "action": "string",
+      "impact": "low | medium | high"
+    }
+  ]
+}
